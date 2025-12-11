@@ -1,0 +1,6 @@
+@ESTUDOS_HostAddress = http://localhost:5114
+
+GET {{ESTUDOS_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
